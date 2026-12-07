@@ -13,6 +13,8 @@
   };
 
   environment.systemPackages = with pkgs; [
+    openmw # Morrowind engine and launcher
+
     heroic # Epic Games, GOG
     prismlauncher # Minecraft
 
